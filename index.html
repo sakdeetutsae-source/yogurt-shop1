@@ -1,70 +1,38 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yogurt Shop</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogurt Shop</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <h1>🥛 YOGURT SHOP</h1>
-    <p>โยเกิร์ตสด อร่อย พร้อมส่ง</p>
-  </header>
 
-  <main>
-    <section class="products">
-      <div class="card">
-        <img src="images/yogurt-strawberry.svg" alt="โยเกิร์ตรสสตรอว์เบอร์รี">
-        <h2>โยเกิร์ตรสสตรอว์เบอร์รี</h2>
-        <p>SKU: YOG-001</p>
-        <p class="stock">มีสินค้า 10 ถ้วย</p>
-        <button onclick="selectProduct('YOG-001')">สั่งซื้อ</button>
-      </div>
+    <header>
+        <h1>YOGURT SHOP</h1>
+        <p>โยเกิร์ตสด อร่อยทุกวัน</p>
+    </header>
 
-      <div class="card">
-        <img src="images/yogurt-original.svg" alt="โยเกิร์ตรสธรรมชาติ">
-        <h2>โยเกิร์ตรสธรรมชาติ</h2>
-        <p>SKU: YOG-002</p>
-        <p class="stock">มีสินค้า 20 ถ้วย</p>
-        <button onclick="selectProduct('YOG-002')">สั่งซื้อ</button>
-      </div>
-    </section>
+    <main>
 
-    <section class="order">
-      <h2>แบบฟอร์มสั่งซื้อ</h2>
-      <form onsubmit="submitOrder(event)">
-        <input id="name" type="text" placeholder="ชื่อลูกค้า" required>
-        <input id="phone" type="tel" placeholder="เบอร์โทรศัพท์" required>
-        <textarea id="address" placeholder="ที่อยู่จัดส่ง" required></textarea>
-        <select id="sku" required>
-          <option value="YOG-001">YOG-001 - สตรอว์เบอร์รี</option>
-          <option value="YOG-002">YOG-002 - ธรรมชาติ</option>
-        </select>
-        <input id="qty" type="number" min="1" placeholder="จำนวน" required>
-        <button type="submit">ยืนยันการสั่งซื้อ</button>
-      </form>
-      <p id="result"></p>
-    </section>
-  </main>
+        <div class="product">
+            <img src="yogurt-original.svg" alt="โยเกิร์ตรสธรรมชาติ">
+            <h2>โยเกิร์ตรสธรรมชาติ</h2>
+            <p>จำนวนสินค้า: 10 ถ้วย</p>
+            <p class="price">25 บาท</p>
+            <button>สั่งซื้อ</button>
+        </div>
 
-  <footer>
-    <p>Yogurt Shop | ระบบสั่งซื้อสินค้า</p>
-  </footer>
+        <div class="product">
+            <img src="yogurt-strawberry.svg" alt="โยเกิร์ตรสสตรอว์เบอร์รี">
+            <h2>โยเกิร์ตรสสตรอว์เบอร์รี</h2>
+            <p>จำนวนสินค้า: 20 ถ้วย</p>
+            <p class="price">30 บาท</p>
+            <button>สั่งซื้อ</button>
+        </div>
 
-  <script>
-    function selectProduct(sku) {
-      document.getElementById("sku").value = sku;
-      document.querySelector(".order").scrollIntoView({behavior: "smooth"});
-    }
+    </main>
 
-    function submitOrder(event) {
-      event.preventDefault();
-      const orderId = "ORD" + Math.floor(1000 + Math.random() * 9000);
-      document.getElementById("result").textContent =
-        "สั่งซื้อสำเร็จ! เลขที่ออเดอร์: " + orderId + " (สถานะ: รอหยิบสินค้า)";
-      event.target.reset();
-    }
-  </script>
 </body>
 </html>
