@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560">
+<rect width="800" height="560" fill="#ffd7e5"/>
+<circle cx="400" cy="270" r="155" fill="#fff"/>
+<path d="M260 260 Q400 180 540 260 L520 390 Q400 450 280 390Z" fill="#fff"/>
+<circle cx="330" cy="290" r="25" fill="#f06b91"/><circle cx="420" cy="330" r="20" fill="#f06b91"/>
+<circle cx="475" cy="275" r="18" fill="#f06b91"/>
+<text x="400" y="100" text-anchor="middle" font-size="44" font-family="Arial" fill="#b52e5c">STRAWBERRY YOGURT</text>
+</svg>
